@@ -1,0 +1,11 @@
+# Generated while running the pipeline - not part of the source code
+mlruns/
+mlartifacts/
+mlflow_server.log
+__pycache__/
+*.pyc
+Xtrain.csv
+Xtest.csv
+ytrain.csv
+ytest.csv
+model_comparison.csv
